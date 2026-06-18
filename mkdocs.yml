@@ -1,0 +1,18 @@
+site_name: openEHR CKM Project Guide
+site_description: Introduction to projects in openEHR CKM and how to build them
+site_url: https://vanessa-pereira.github.io/openehr-ckm-project-guide/
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - What is a Project?: project.md
+  - Building a Project: build-project.md
+  - Glossary: glossary.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
