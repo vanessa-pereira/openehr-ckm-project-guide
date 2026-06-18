@@ -1,1 +1,0 @@
-# openehr-ckm-project-guide
